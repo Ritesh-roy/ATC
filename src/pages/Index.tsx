@@ -119,6 +119,8 @@ const Index = () => {
         </div>
       </section>
 
+      <PartnerMarquee />
+
       {/* SERVICES */}
       <section className="section bg-muted">
         <div className="container-pro">
