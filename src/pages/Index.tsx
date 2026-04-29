@@ -131,23 +131,25 @@ const Index = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {services.map(({ icon: Icon, title, desc, img }) => (
-              <div key={title} className="group bg-card rounded-xl overflow-hidden border border-border transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
-                <div className="relative h-48 overflow-hidden">
-                  <img src={img} alt={title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
-                  <div className="absolute bottom-4 left-4 w-12 h-12 rounded-md bg-gradient-gold flex items-center justify-center text-primary">
-                    <Icon className="w-6 h-6" />
+            {services.map(({ icon: Icon, title, desc, img }, i) => (
+              <Reveal key={title} delay={i * 100}>
+                <div className="group bg-card rounded-xl overflow-hidden border border-border transition-all duration-500 hover:-translate-y-2 hover:shadow-xl h-full">
+                  <div className="relative h-48 overflow-hidden">
+                    <img src={img} alt={title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
+                    <div className="absolute bottom-4 left-4 w-12 h-12 rounded-md bg-gradient-gold flex items-center justify-center text-primary">
+                      <Icon className="w-6 h-6" />
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <h3 className="font-display text-xl text-primary">{title}</h3>
+                    <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{desc}</p>
+                    <Link to="/services" className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:text-accent transition-colors">
+                      Learn more <ArrowRight className="w-4 h-4" />
+                    </Link>
                   </div>
                 </div>
-                <div className="p-6">
-                  <h3 className="font-display text-xl text-primary">{title}</h3>
-                  <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{desc}</p>
-                  <Link to="/services" className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:text-accent transition-colors">
-                    Learn more <ArrowRight className="w-4 h-4" />
-                  </Link>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
