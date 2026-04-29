@@ -7,7 +7,9 @@ const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
+  { to: "/industries", label: "Industries" },
   { to: "/branches", label: "Branches" },
+  { to: "/news", label: "News" },
   { to: "/careers", label: "Careers" },
   { to: "/contact", label: "Contact" },
 ];
