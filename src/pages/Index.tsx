@@ -76,7 +76,9 @@ const Index = () => {
           <div className="container-pro grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
             {stats.map((s) => (
               <div key={s.l} className="py-6 text-center text-primary-foreground">
-                <div className="font-display text-3xl md:text-4xl text-accent">{s.v}</div>
+                <div className="font-display text-3xl md:text-4xl text-accent">
+                  <CountUp to={s.n} suffix={s.suffix} />
+                </div>
                 <div className="text-xs uppercase tracking-widest text-white/70 mt-1">{s.l}</div>
               </div>
             ))}
