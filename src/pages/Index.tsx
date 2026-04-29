@@ -6,6 +6,9 @@ import serviceTrucks from "@/assets/service-trucks.jpg";
 import serviceWarehouse from "@/assets/service-warehouse.jpg";
 import serviceAir from "@/assets/service-air.jpg";
 import serviceSea from "@/assets/service-sea.jpg";
+import CountUp from "@/components/CountUp";
+import Reveal from "@/components/Reveal";
+import PartnerMarquee from "@/components/PartnerMarquee";
 
 const services = [
   { icon: Ship, title: "Ocean Freight", desc: "FCL & LCL shipping across 180+ ports worldwide.", img: serviceSea },
