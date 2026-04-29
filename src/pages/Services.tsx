@@ -67,6 +67,8 @@ const Services = () => (
         </div>
       </div>
     </section>
+
+    <FAQ />
   </>
 );
 
