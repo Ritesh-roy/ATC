@@ -65,8 +65,8 @@ const Index = () => {
               End-to-end transportation, import, and export solutions across 65 countries — engineered for speed, safety, and scale.
             </p>
             <div className="mt-10 flex flex-wrap gap-4 animate-slide-up" style={{ animationDelay: '0.4s' }}>
-              <Link to="/contact" className="btn-gold">Request a Quote <ArrowRight className="w-4 h-4" /></Link>
-              <Link to="/login" className="btn-ghost-light"><Search className="w-4 h-4" /> Track Shipment</Link>
+              <Link to="/quote" className="btn-gold">Request a Quote <ArrowRight className="w-4 h-4" /></Link>
+              <Link to="/track" className="btn-ghost-light"><Search className="w-4 h-4" /> Track Shipment</Link>
             </div>
           </div>
         </div>
@@ -189,9 +189,9 @@ const Index = () => {
               From the Port of Singapore to the heart of Rotterdam, our owned hubs and vetted partners give you seamless visibility and accountability — wherever your cargo travels.
             </p>
             <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
-              {[{v:"6", l:"Continents"}, {v:"65", l:"Countries"}, {v:"180+", l:"Ports"}].map(s => (
+              {[{n:6, suffix:"", l:"Continents"}, {n:65, suffix:"", l:"Countries"}, {n:180, suffix:"+", l:"Ports"}].map(s => (
                 <div key={s.l}>
-                  <div className="font-display text-3xl text-accent">{s.v}</div>
+                  <div className="font-display text-3xl text-accent"><CountUp to={s.n} suffix={s.suffix} /></div>
                   <div className="text-xs uppercase tracking-widest text-white/60 mt-1">{s.l}</div>
                 </div>
               ))}
@@ -291,7 +291,7 @@ const Index = () => {
           <h2 className="font-display text-4xl md:text-6xl font-bold text-balance max-w-3xl mx-auto">Ready to move your cargo with confidence?</h2>
           <p className="mt-6 text-lg text-white/80 max-w-xl mx-auto">Get a tailored quote within 24 hours from our global logistics specialists.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <Link to="/contact" className="btn-gold">Request a Quote</Link>
+            <Link to="/quote" className="btn-gold">Request a Quote</Link>
             <Link to="/branches" className="btn-ghost-light">Find a Branch</Link>
           </div>
         </div>
