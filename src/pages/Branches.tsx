@@ -3,18 +3,18 @@ import { MapPin, Phone, Mail, Search } from "lucide-react";
 import { useMemo, useState } from "react";
 
 const branches = [
-  { city: "Singapore", region: "Asia Pacific", country: "Singapore", addr: "200 Harbor Drive, Singapore 018956", phone: "+65 6500 1234", email: "sg@meridian.com", hq: true },
-  { city: "Hong Kong", region: "Asia Pacific", country: "China SAR", addr: "Suite 4801, ICC, 1 Austin Road West, Kowloon", phone: "+852 2890 6677", email: "hk@meridian.com" },
-  { city: "Shanghai", region: "Asia Pacific", country: "China", addr: "Tower B, Lujiazui Financial District, Pudong", phone: "+86 21 6080 9900", email: "sh@meridian.com" },
-  { city: "Tokyo", region: "Asia Pacific", country: "Japan", addr: "Shiodome City Center, Minato-ku, Tokyo", phone: "+81 3 6253 4400", email: "tk@meridian.com" },
-  { city: "Mumbai", region: "Asia Pacific", country: "India", addr: "BKC One, Bandra Kurla Complex, Mumbai 400051", phone: "+91 22 6133 8800", email: "mb@meridian.com" },
-  { city: "Rotterdam", region: "Europe", country: "Netherlands", addr: "Maasboulevard 100, 3063 NS Rotterdam", phone: "+31 10 200 3456", email: "rt@meridian.com" },
-  { city: "Hamburg", region: "Europe", country: "Germany", addr: "HafenCity, Am Sandtorkai 50, 20457 Hamburg", phone: "+49 40 3299 6600", email: "hh@meridian.com" },
-  { city: "London", region: "Europe", country: "United Kingdom", addr: "1 Canada Square, Canary Wharf, London E14 5AB", phone: "+44 20 7946 1100", email: "ln@meridian.com" },
-  { city: "Dubai", region: "Middle East", country: "UAE", addr: "Jebel Ali Free Zone, Gate 4, Dubai", phone: "+971 4 555 7788", email: "db@meridian.com" },
-  { city: "Los Angeles", region: "Americas", country: "USA", addr: "1500 S Wilmington Ave, Long Beach, CA 90810", phone: "+1 213 555 4400", email: "la@meridian.com" },
-  { city: "New York", region: "Americas", country: "USA", addr: "200 Liberty Street, 23rd Floor, New York, NY 10281", phone: "+1 212 555 9988", email: "ny@meridian.com" },
-  { city: "São Paulo", region: "Americas", country: "Brazil", addr: "Av. Paulista 1374, Bela Vista, São Paulo", phone: "+55 11 3043 7700", email: "sp@meridian.com" },
+  { city: "Singapore", region: "Asia Pacific", country: "Singapore", addr: "200 Harbor Drive, Singapore 018956", phone: "+65 6500 1234", email: "sg@leologistics.com", hq: true },
+  { city: "Hong Kong", region: "Asia Pacific", country: "China SAR", addr: "Suite 4801, ICC, 1 Austin Road West, Kowloon", phone: "+852 2890 6677", email: "hk@leologistics.com" },
+  { city: "Shanghai", region: "Asia Pacific", country: "China", addr: "Tower B, Lujiazui Financial District, Pudong", phone: "+86 21 6080 9900", email: "sh@leologistics.com" },
+  { city: "Tokyo", region: "Asia Pacific", country: "Japan", addr: "Shiodome City Center, Minato-ku, Tokyo", phone: "+81 3 6253 4400", email: "tk@leologistics.com" },
+  { city: "Mumbai", region: "Asia Pacific", country: "India", addr: "BKC One, Bandra Kurla Complex, Mumbai 400051", phone: "+91 22 6133 8800", email: "mb@leologistics.com" },
+  { city: "Rotterdam", region: "Europe", country: "Netherlands", addr: "Maasboulevard 100, 3063 NS Rotterdam", phone: "+31 10 200 3456", email: "rt@leologistics.com" },
+  { city: "Hamburg", region: "Europe", country: "Germany", addr: "HafenCity, Am Sandtorkai 50, 20457 Hamburg", phone: "+49 40 3299 6600", email: "hh@leologistics.com" },
+  { city: "London", region: "Europe", country: "United Kingdom", addr: "1 Canada Square, Canary Wharf, London E14 5AB", phone: "+44 20 7946 1100", email: "ln@leologistics.com" },
+  { city: "Dubai", region: "Middle East", country: "UAE", addr: "Jebel Ali Free Zone, Gate 4, Dubai", phone: "+971 4 555 7788", email: "db@leologistics.com" },
+  { city: "Los Angeles", region: "Americas", country: "USA", addr: "1500 S Wilmington Ave, Long Beach, CA 90810", phone: "+1 213 555 4400", email: "la@leologistics.com" },
+  { city: "New York", region: "Americas", country: "USA", addr: "200 Liberty Street, 23rd Floor, New York, NY 10281", phone: "+1 212 555 9988", email: "ny@leologistics.com" },
+  { city: "São Paulo", region: "Americas", country: "Brazil", addr: "Av. Paulista 1374, Bela Vista, São Paulo", phone: "+55 11 3043 7700", email: "sp@leologistics.com" },
 ];
 
 const regions = ["All", "Asia Pacific", "Europe", "Middle East", "Americas"];
@@ -30,7 +30,7 @@ const Branches = () => {
 
   return (
     <>
-      <PageHero eyebrow="Branch Locator" title="65 countries. One Meridian." subtitle="Find a branch near you and connect directly with our local logistics specialists.">
+      <PageHero eyebrow="Branch Locator" title="65 countries. One LEO." subtitle="Find a branch near you and connect directly with our local logistics specialists.">
         <div className="bg-card rounded-xl p-3 flex items-center gap-2 max-w-xl shadow-elegant">
           <Search className="w-5 h-5 text-muted-foreground ml-3" />
           <input

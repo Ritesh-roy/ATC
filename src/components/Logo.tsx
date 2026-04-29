@@ -9,7 +9,7 @@ const Logo = ({ light = false }: { light?: boolean }) => (
       </svg>
     </div>
     <div className="leading-tight">
-      <div className={`font-display text-xl font-bold ${light ? 'text-white' : 'text-primary'}`}>Meridian</div>
+      <div className={`font-display text-xl font-bold ${light ? 'text-white' : 'text-primary'}`}>LEO</div>
       <div className={`text-[10px] uppercase tracking-[0.2em] ${light ? 'text-white/70' : 'text-muted-foreground'}`}>Global Logistics</div>
     </div>
   </Link>

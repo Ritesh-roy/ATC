@@ -39,9 +39,9 @@ const branches = [
 ];
 
 const testimonials = [
-  { q: "Meridian transformed our supply chain. Lead times dropped 22% in the first quarter alone.", a: "Linnea Holst", r: "VP Operations, Nordvest Manufacturing" },
+  { q: "LEO transformed our supply chain. Lead times dropped 22% in the first quarter alone.", a: "Linnea Holst", r: "VP Operations, Nordvest Manufacturing" },
   { q: "The most reliable freight partner we've worked with in 15 years. Their visibility platform is best-in-class.", a: "Marcus Chen", r: "Head of Logistics, Pacifica Trade Co." },
-  { q: "When customs got complicated in three regions at once, Meridian's team handled it without a single delay.", a: "Amara Okafor", r: "Director, Continental Imports Ltd." },
+  { q: "When customs got complicated in three regions at once, LEO's team handled it without a single delay.", a: "Amara Okafor", r: "Director, Continental Imports Ltd." },
 ];
 
 const Index = () => {
@@ -96,7 +96,7 @@ const Index = () => {
             </h2>
             <div className="gold-bar my-6" />
             <p className="text-muted-foreground text-lg leading-relaxed">
-              For more than two decades, Meridian Global Logistics has been the trusted backbone of international trade for manufacturers, retailers, and enterprises. We blend deep regional expertise with modern technology to keep your cargo moving — predictably, securely, and at the right cost.
+              For more than two decades, LEO Global Logistics has been the trusted backbone of international trade for manufacturers, retailers, and enterprises. We blend deep regional expertise with modern technology to keep your cargo moving — predictably, securely, and at the right cost.
             </p>
             <div className="mt-8 grid grid-cols-2 gap-6">
               {[{ i: FileCheck, t: "ISO 9001 Certified" }, { i: ShieldCheck, t: "AEO Approved" }].map(({i: I, t}) => (
@@ -159,7 +159,7 @@ const Index = () => {
       <section className="section">
         <div className="container-pro grid lg:grid-cols-2 gap-16">
           <div>
-            <div className="eyebrow mb-5">Why Meridian</div>
+            <div className="eyebrow mb-5">Why LEO</div>
             <h2 className="font-display text-4xl md:text-5xl font-bold text-primary text-balance">Reliability you can build a business on.</h2>
             <div className="gold-bar my-6" />
             <p className="text-muted-foreground text-lg leading-relaxed">

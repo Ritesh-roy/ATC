@@ -35,7 +35,7 @@ const Careers = () => {
       <section className="section">
         <div className="container-pro">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <div className="eyebrow justify-center inline-flex mb-5">Why Meridian</div>
+            <div className="eyebrow justify-center inline-flex mb-5">Why LEO</div>
             <h2 className="font-display text-4xl md:text-5xl text-primary font-bold text-balance">A place to grow your craft.</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -94,7 +94,7 @@ const Careers = () => {
             </div>
             <Field label="Role of interest" value={form.role} onChange={(v) => setForm({ ...form, role: v })} />
             <div>
-              <label className="block text-sm font-semibold text-primary mb-2">Why Meridian?</label>
+            <label className="block text-sm font-semibold text-primary mb-2">Why LEO?</label>
               <textarea required value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} rows={5}
                 className="w-full px-4 py-3 rounded-md border border-input bg-background focus:ring-2 focus:ring-accent focus:outline-none transition" />
             </div>

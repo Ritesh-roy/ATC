@@ -40,7 +40,7 @@ const NewsArticle = () => {
               The logistics industry has never moved faster. Geopolitical realignments, evolving customs frameworks, and rising customer expectations are reshaping how cargo flows around the world. For shippers, the difference between thriving and merely surviving comes down to choosing the right partners and the right technology.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-5">
-              At Meridian, we believe the next decade will reward operators who combine deep regional expertise with modern, transparent platforms. Our work with thousands of clients across 65 countries has shown us that visibility, accountability, and adaptability are the three pillars of resilient supply chains.
+              At LEO, we believe the next decade will reward operators who combine deep regional expertise with modern, transparent platforms. Our work with thousands of clients across 65 countries has shown us that visibility, accountability, and adaptability are the three pillars of resilient supply chains.
             </p>
 
             <h2 className="font-display text-3xl text-primary mt-12 mb-4">What this means for shippers</h2>

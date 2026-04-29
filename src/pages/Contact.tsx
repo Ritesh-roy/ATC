@@ -51,7 +51,7 @@ const Contact = () => {
           <div className="space-y-5">
             {[
               { i: Phone, t: "Call us", d: "+1 800 555 1234", s: "Mon–Fri, 24/5 global desk" },
-              { i: Mail, t: "Email us", d: "hello@meridianlogistics.com", s: "We reply within 24 hours" },
+              { i: Mail, t: "Email us", d: "hello@leologistics.com", s: "We reply within 24 hours" },
               { i: MapPin, t: "HQ Address", d: "200 Harbor Drive", s: "Singapore 018956" },
               { i: Clock, t: "Operating Hours", d: "24/7 Customer Support", s: "Across all global hubs" },
             ].map(({ i: Icon, t, d, s }) => (
@@ -74,7 +74,7 @@ const Contact = () => {
         <div className="container-pro">
           <div className="rounded-xl overflow-hidden shadow-xl border border-border h-[450px]">
             <iframe
-              title="Meridian HQ Map"
+              title="LEO HQ Map"
               src="https://www.openstreetmap.org/export/embed.html?bbox=103.83%2C1.27%2C103.87%2C1.30&layer=mapnik&marker=1.2842%2C103.8500"
               className="w-full h-full border-0"
               loading="lazy"

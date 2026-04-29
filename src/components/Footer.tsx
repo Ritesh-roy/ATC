@@ -47,13 +47,13 @@ const Footer = () => (
         <ul className="space-y-3 text-sm text-white/70">
           <li className="flex items-start gap-3"><MapPin className="w-4 h-4 mt-0.5 text-accent" /> 200 Harbor Drive, Singapore 018956</li>
           <li className="flex items-center gap-3"><Phone className="w-4 h-4 text-accent" /> +1 800 555 1234</li>
-          <li className="flex items-center gap-3"><Mail className="w-4 h-4 text-accent" /> hello@meridianlogistics.com</li>
+          <li className="flex items-center gap-3"><Mail className="w-4 h-4 text-accent" /> hello@leologistics.com</li>
         </ul>
       </div>
     </div>
 
     <div className="container-pro mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between gap-4 text-sm text-white/60">
-      <p>© {new Date().getFullYear()} Meridian Global Logistics. All rights reserved.</p>
+      <p>© {new Date().getFullYear()} LEO Global Logistics. All rights reserved.</p>
       <div className="flex gap-6">
         <a href="#" className="hover:text-accent">Privacy</a>
         <a href="#" className="hover:text-accent">Terms</a>

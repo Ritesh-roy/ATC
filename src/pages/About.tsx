@@ -12,13 +12,13 @@ const milestones = [
   { y: "1998", t: "Founded in Singapore", d: "Started as a regional freight forwarder serving Southeast Asia." },
   { y: "2006", t: "Expansion into Europe", d: "Opened our Rotterdam hub, unlocking the Asia–Europe corridor." },
   { y: "2014", t: "Americas Network", d: "Established offices across North and South America." },
-  { y: "2020", t: "Digital Transformation", d: "Launched the Meridian visibility and tracking platform." },
+  { y: "2020", t: "Digital Transformation", d: "Launched the LEO visibility and tracking platform." },
   { y: "2025", t: "65 Countries", d: "Now operating across six continents with 1,200+ specialists." },
 ];
 
 const About = () => (
   <>
-    <PageHero eyebrow="About Meridian" title="Three decades of moving the world's most important cargo." subtitle="From a single Singapore office to a network spanning six continents, our story is one of trust, technology, and tireless service." />
+    <PageHero eyebrow="About LEO" title="Three decades of moving the world's most important cargo." subtitle="From a single Singapore office to a network spanning six continents, our story is one of trust, technology, and tireless service." />
     <section className="section">
       <div className="container-pro grid lg:grid-cols-2 gap-16 items-center">
         <div>
@@ -26,13 +26,13 @@ const About = () => (
           <h2 className="font-display text-4xl md:text-5xl text-primary font-bold text-balance">Built by logisticians, for logisticians.</h2>
           <div className="gold-bar my-6" />
           <p className="text-muted-foreground text-lg leading-relaxed">
-            Meridian was founded in 1998 by a small team of freight veterans who believed shippers deserved better — better visibility, better service, and better outcomes. Twenty-seven years later, that belief still drives every decision we make.
+            LEO was founded in 1998 by a small team of freight veterans who believed shippers deserved better — better visibility, better service, and better outcomes. Twenty-seven years later, that belief still drives every decision we make.
           </p>
           <p className="text-muted-foreground text-lg leading-relaxed mt-4">
             Today, our 1,200+ specialists in 65 countries deliver complex, multimodal logistics solutions for industry leaders in manufacturing, retail, energy, and beyond. We combine deep operational expertise with proprietary technology to keep your supply chain moving, no matter what the world throws at it.
           </p>
         </div>
-        <img src={aboutTeam} alt="Meridian operations team" loading="lazy" className="rounded-xl shadow-xl w-full h-[520px] object-cover" />
+        <img src={aboutTeam} alt="LEO operations team" loading="lazy" className="rounded-xl shadow-xl w-full h-[520px] object-cover" />
       </div>
     </section>
 
