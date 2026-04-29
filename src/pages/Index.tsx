@@ -18,10 +18,10 @@ const services = [
 ];
 
 const stats = [
-  { v: "180+", l: "Global Ports" },
-  { v: "65", l: "Countries Served" },
-  { v: "27 yrs", l: "In Business" },
-  { v: "12,000+", l: "Clients Worldwide" },
+  { n: 180, suffix: "+", l: "Global Ports" },
+  { n: 65, suffix: "", l: "Countries Served" },
+  { n: 27, suffix: " yrs", l: "In Business" },
+  { n: 12000, suffix: "+", l: "Clients Worldwide" },
 ];
 
 const reasons = [
