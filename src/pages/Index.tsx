@@ -6,6 +6,9 @@ import serviceTrucks from "@/assets/service-trucks.jpg";
 import serviceWarehouse from "@/assets/service-warehouse.jpg";
 import serviceAir from "@/assets/service-air.jpg";
 import serviceSea from "@/assets/service-sea.jpg";
+import CountUp from "@/components/CountUp";
+import Reveal from "@/components/Reveal";
+import PartnerMarquee from "@/components/PartnerMarquee";
 
 const services = [
   { icon: Ship, title: "Ocean Freight", desc: "FCL & LCL shipping across 180+ ports worldwide.", img: serviceSea },
@@ -15,10 +18,10 @@ const services = [
 ];
 
 const stats = [
-  { v: "180+", l: "Global Ports" },
-  { v: "65", l: "Countries Served" },
-  { v: "27 yrs", l: "In Business" },
-  { v: "12,000+", l: "Clients Worldwide" },
+  { n: 180, suffix: "+", l: "Global Ports" },
+  { n: 65, suffix: "", l: "Countries Served" },
+  { n: 27, suffix: " yrs", l: "In Business" },
+  { n: 12000, suffix: "+", l: "Clients Worldwide" },
 ];
 
 const reasons = [
@@ -62,8 +65,8 @@ const Index = () => {
               End-to-end transportation, import, and export solutions across 65 countries — engineered for speed, safety, and scale.
             </p>
             <div className="mt-10 flex flex-wrap gap-4 animate-slide-up" style={{ animationDelay: '0.4s' }}>
-              <Link to="/contact" className="btn-gold">Request a Quote <ArrowRight className="w-4 h-4" /></Link>
-              <Link to="/login" className="btn-ghost-light"><Search className="w-4 h-4" /> Track Shipment</Link>
+              <Link to="/quote" className="btn-gold">Request a Quote <ArrowRight className="w-4 h-4" /></Link>
+              <Link to="/track" className="btn-ghost-light"><Search className="w-4 h-4" /> Track Shipment</Link>
             </div>
           </div>
         </div>
@@ -73,7 +76,9 @@ const Index = () => {
           <div className="container-pro grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
             {stats.map((s) => (
               <div key={s.l} className="py-6 text-center text-primary-foreground">
-                <div className="font-display text-3xl md:text-4xl text-accent">{s.v}</div>
+                <div className="font-display text-3xl md:text-4xl text-accent">
+                  <CountUp to={s.n} suffix={s.suffix} />
+                </div>
                 <div className="text-xs uppercase tracking-widest text-white/70 mt-1">{s.l}</div>
               </div>
             ))}
@@ -114,6 +119,8 @@ const Index = () => {
         </div>
       </section>
 
+      <PartnerMarquee />
+
       {/* SERVICES */}
       <section className="section bg-muted">
         <div className="container-pro">
@@ -124,23 +131,25 @@ const Index = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {services.map(({ icon: Icon, title, desc, img }) => (
-              <div key={title} className="group bg-card rounded-xl overflow-hidden border border-border transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
-                <div className="relative h-48 overflow-hidden">
-                  <img src={img} alt={title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
-                  <div className="absolute bottom-4 left-4 w-12 h-12 rounded-md bg-gradient-gold flex items-center justify-center text-primary">
-                    <Icon className="w-6 h-6" />
+            {services.map(({ icon: Icon, title, desc, img }, i) => (
+              <Reveal key={title} delay={i * 100}>
+                <div className="group bg-card rounded-xl overflow-hidden border border-border transition-all duration-500 hover:-translate-y-2 hover:shadow-xl h-full">
+                  <div className="relative h-48 overflow-hidden">
+                    <img src={img} alt={title} loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent" />
+                    <div className="absolute bottom-4 left-4 w-12 h-12 rounded-md bg-gradient-gold flex items-center justify-center text-primary">
+                      <Icon className="w-6 h-6" />
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <h3 className="font-display text-xl text-primary">{title}</h3>
+                    <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{desc}</p>
+                    <Link to="/services" className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:text-accent transition-colors">
+                      Learn more <ArrowRight className="w-4 h-4" />
+                    </Link>
                   </div>
                 </div>
-                <div className="p-6">
-                  <h3 className="font-display text-xl text-primary">{title}</h3>
-                  <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{desc}</p>
-                  <Link to="/services" className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-secondary hover:text-accent transition-colors">
-                    Learn more <ArrowRight className="w-4 h-4" />
-                  </Link>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -184,9 +193,9 @@ const Index = () => {
               From the Port of Singapore to the heart of Rotterdam, our owned hubs and vetted partners give you seamless visibility and accountability — wherever your cargo travels.
             </p>
             <div className="mt-10 grid grid-cols-3 gap-6 max-w-md">
-              {[{v:"6", l:"Continents"}, {v:"65", l:"Countries"}, {v:"180+", l:"Ports"}].map(s => (
+              {[{n:6, suffix:"", l:"Continents"}, {n:65, suffix:"", l:"Countries"}, {n:180, suffix:"+", l:"Ports"}].map(s => (
                 <div key={s.l}>
-                  <div className="font-display text-3xl text-accent">{s.v}</div>
+                  <div className="font-display text-3xl text-accent"><CountUp to={s.n} suffix={s.suffix} /></div>
                   <div className="text-xs uppercase tracking-widest text-white/60 mt-1">{s.l}</div>
                 </div>
               ))}
@@ -286,7 +295,7 @@ const Index = () => {
           <h2 className="font-display text-4xl md:text-6xl font-bold text-balance max-w-3xl mx-auto">Ready to move your cargo with confidence?</h2>
           <p className="mt-6 text-lg text-white/80 max-w-xl mx-auto">Get a tailored quote within 24 hours from our global logistics specialists.</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
-            <Link to="/contact" className="btn-gold">Request a Quote</Link>
+            <Link to="/quote" className="btn-gold">Request a Quote</Link>
             <Link to="/branches" className="btn-ghost-light">Find a Branch</Link>
           </div>
         </div>

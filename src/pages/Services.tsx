@@ -1,4 +1,5 @@
 import PageHero from "@/components/PageHero";
+import FAQ from "@/components/FAQ";
 import { Link } from "react-router-dom";
 import { Ship, Plane, Truck, Warehouse, FileCheck, PackageCheck, ArrowRight, CheckCircle2 } from "lucide-react";
 import serviceSea from "@/assets/service-sea.jpg";
@@ -66,6 +67,8 @@ const Services = () => (
         </div>
       </div>
     </section>
+
+    <FAQ />
   </>
 );
 

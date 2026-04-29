@@ -12,6 +12,11 @@ import Careers from "./pages/Careers.tsx";
 import Contact from "./pages/Contact.tsx";
 import Branches from "./pages/Branches.tsx";
 import Login from "./pages/Login.tsx";
+import Industries from "./pages/Industries.tsx";
+import News from "./pages/News.tsx";
+import NewsArticle from "./pages/NewsArticle.tsx";
+import Track from "./pages/Track.tsx";
+import Quote from "./pages/Quote.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -37,6 +42,11 @@ const App = () => (
           <Route path="/careers" element={<Layout><Careers /></Layout>} />
           <Route path="/contact" element={<Layout><Contact /></Layout>} />
           <Route path="/branches" element={<Layout><Branches /></Layout>} />
+          <Route path="/industries" element={<Layout><Industries /></Layout>} />
+          <Route path="/news" element={<Layout><News /></Layout>} />
+          <Route path="/news/:slug" element={<Layout><NewsArticle /></Layout>} />
+          <Route path="/track" element={<Layout><Track /></Layout>} />
+          <Route path="/quote" element={<Layout><Quote /></Layout>} />
           <Route path="*" element={<Layout><NotFound /></Layout>} />
         </Routes>
       </BrowserRouter>

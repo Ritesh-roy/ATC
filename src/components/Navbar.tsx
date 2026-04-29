@@ -7,7 +7,9 @@ const links = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
+  { to: "/industries", label: "Industries" },
   { to: "/branches", label: "Branches" },
+  { to: "/news", label: "News" },
   { to: "/careers", label: "Careers" },
   { to: "/contact", label: "Contact" },
 ];
@@ -38,14 +40,14 @@ const Navbar = () => {
       <div className="container-pro flex items-center justify-between">
         <Logo light={transparent} />
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden xl:flex items-center gap-0.5">
           {links.map((l) => (
             <NavLink
               key={l.to}
               to={l.to}
               end={l.to === "/"}
               className={({ isActive }) =>
-                `px-4 py-2 text-sm font-medium rounded-md transition-colors relative ${
+                `px-3 py-2 text-sm font-medium rounded-md transition-colors relative ${
                   transparent ? "text-white/90 hover:text-white" : "text-foreground/80 hover:text-primary"
                 } ${isActive ? "!text-accent" : ""}`
               }
